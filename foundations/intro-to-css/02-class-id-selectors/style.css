@@ -1,1 +1,22 @@
 /* Add CSS Styling */
+
+.odd-element {
+    background-color: rgb(207, 89, 109);
+    font-family: Verdana,"DejaVu Sans",sans-serif;
+}
+
+.odd-element.plus {
+    font-size: 24px;
+}
+
+#line-two {
+    font-size: 36px;
+    color: rgb(10, 10, 214);
+}
+
+#line-four {
+    background-color: rgb(124, 228, 124);
+    font-size: 24px;
+    font-weight: 700;
+
+}
