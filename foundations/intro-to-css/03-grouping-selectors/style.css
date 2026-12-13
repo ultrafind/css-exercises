@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+
+.left {
+    background-color: black;
+    color: #fff;
+}
+
+.right {
+    background-color: hsl(66, 100%, 50%);
+}
+
+.shared {
+    font-family: 'Times New Roman', Helvitica,sans-serif;
+    font-size: 28px;
+}
